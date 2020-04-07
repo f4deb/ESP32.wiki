@@ -1,1 +1,3 @@
-Welcome to the ESP32 wiki!
+ESP32
+
+- Liaison série via telnet à travers un ESP32-WROOM
